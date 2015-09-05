@@ -1,5 +1,11 @@
 Welcome to the pvgaming.github.io wiki!
 
+We're using 3 Main Language Styles - 
 
 * [CSS](https://github.com/pvgaming/pvgaming.github.io/wiki/CSS)
-* [Markup](https://github.com/pvgaming/pvgaming.github.io/wiki/HTML)
+* [Markup](https://github.com/pvgaming/pvgaming.github.io/wiki/Markup)
+
+To support our 2 Teams - 
+
+* [Uberstrike]()
+* [CS:GO]()
