@@ -8,4 +8,4 @@ We're using 3 Main Language Styles -
 To support our 2 Teams - 
 
 * [Uberstrike]()
-* [CS:GO]()
+* [CS:GO](https://github.com/pvgaming/pvgaming.github.io/wiki/CS:GO)
