@@ -1,4 +1,4 @@
-Welcome to the pvgaming.github.io wiki!
+Welcome to the pvgaming.github.io wiki! This is website of a 3 year old clan based on Uberstrike and Counterstrike:Global Offensive. 
 
 We're using 3 Main Language Styles - 
 
